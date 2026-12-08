@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System;
@@ -16,7 +16,7 @@ using Syncfusion.DocIO.DLS;
 using Microsoft.AspNetCore.Http.Features;
 using System.Text.RegularExpressions;
 
-namespace Import_RTF_File.Data
+namespace Import_RTF_File.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
@@ -54,7 +54,7 @@ namespace Import_RTF_File.Data
                     };
                     HtmlString = ExtractBodyContent(HtmlString);
                     var str = HtmlString.Replace("\r\n", "");
-                    Response.Headers.Add("rteValue", str);
+                    Response.Headers["rteValue"] = str;
                 }
             }
             return HtmlString;

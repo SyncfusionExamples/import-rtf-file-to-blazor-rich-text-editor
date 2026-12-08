@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using Syncfusion.HtmlConverter;
 
 
 
-namespace Import_RTF_File.Data
+namespace Import_RTF_File.Services
 {
     public class ExportService
     {
