@@ -1,43 +1,56 @@
 # Import RTF file in Blazor Rich Text Editor
 
-Sample showing how to import RTF files into the Blazor Rich Text Editor using a file uploader and the uploader success event.
+Sample showing how to import RTF files into the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) using a file uploader and the uploader success event.
 
-## Project Overview
+## Overview
 
 This sample demonstrates reading an uploaded RTF file via the file uploader component, extracting the RTF content on upload success, and importing the resulting content into the Rich Text Editor for editing or display.
 
-## Key Points
+## Features
 
-- Use file uploader to select and upload an RTF file
-- Handle uploader success event to retrieve RTF content
-- Import RTF content into the Rich Text Editor
+- **RTF file import support** - Demonstrates how to import Rich Text Format (RTF) documents into the Rich Text Editor.
+- **Rich content conversion** - Converts RTF document content into editable Rich Text Editor format while preserving document structure.
+- **Formatted content rendering** - Maintains text styles, fonts, paragraphs, lists, and other formatting elements during import.
+- **File upload integration** - Allows users to select and upload RTF files directly into the editor.
+- **Seamless content editing** - Enables imported RTF content to be viewed, modified, and formatted within the Rich Text Editor.
+- **Document migration support** - Facilitates the transition of content from existing RTF documents into web-based editing applications.
+- **Improved content management** - Simplifies the process of importing and managing externally created documents.
+- **Cross-format compatibility** - Supports RTF files generated from applications such as Microsoft Word and other compatible editors.
+- **Syncfusion Rich Text Editor integration** - Showcases document import capabilities using the Syncfusion Blazor Rich Text Editor component.
 
 ## Prerequisites
 
-- .NET 10.0 SDK
-- Visual Studio 2022+ or VS Code
-- Syncfusion license (if required by project packages)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Setup & Running Steps
+## How to run the project
 
-Installation
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/import-rtf-file-to-blazor-rich-text-editor.git
-cd import-rtf-file-to-blazor-rich-text-editor
-```
+* Checkout this project to a location in your disk.
+* Open the project (`Import_RTF_File.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-Restore NuGet packages
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Import_RTF_File.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-Run the application
+* Run the application:
 
 ```bash
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Usage
 
@@ -55,6 +68,6 @@ This sample is provided for demonstration purposes. For issues, open an issue in
 ## See also
 
 - [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
-- [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
+- [Documentation](https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/import-export#import-to-rtf-file)
 
->Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-rich-text-editor) page.
+>Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) page.

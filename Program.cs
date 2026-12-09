@@ -8,7 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 builder.Services.AddControllers();
-builder.Services.AddSyncfusionBlazor(options => { options.IgnoreScriptIsolation = false; });
+builder.Services.AddSyncfusionBlazor();
 builder.Services.AddSingleton<ExportService>();
 
 var app = builder.Build();
